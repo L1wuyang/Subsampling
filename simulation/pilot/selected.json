@@ -1,0 +1,314 @@
+[
+  {
+    "direction": "row",
+    "method": "Ridge",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "base",
+      "c": 1.0,
+      "fast": false,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "Ridge",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "base",
+      "c": 1.0,
+      "fast": false,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "Landweber",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c1_fast_T0.5",
+      "c": 1.0,
+      "fast": true,
+      "time_factor": 0.5,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "Landweber",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "Showalter",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "Showalter",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "HBF",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "HBF",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "Nesterov",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "Nesterov",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "SOAR",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "row",
+    "method": "SOAR",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "Ridge",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "Ridge",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "Landweber",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c1_fast_T0.5",
+      "c": 1.0,
+      "fast": true,
+      "time_factor": 0.5,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "Landweber",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "Showalter",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c1_fast_T0.5",
+      "c": 1.0,
+      "fast": true,
+      "time_factor": 0.5,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "Showalter",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c1_fast_T0.5",
+      "c": 1.0,
+      "fast": true,
+      "time_factor": 0.5,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "HBF",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c1_fast_T0.5",
+      "c": 1.0,
+      "fast": true,
+      "time_factor": 0.5,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "HBF",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c1_fast_T0.5",
+      "c": 1.0,
+      "fast": true,
+      "time_factor": 0.5,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "Nesterov",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "Nesterov",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "SOAR",
+    "fraction": 0.025,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  },
+  {
+    "direction": "column",
+    "method": "SOAR",
+    "fraction": 0.05,
+    "candidate": {
+      "id": "c2_fast",
+      "c": 2.0,
+      "fast": true,
+      "time_factor": 1.0,
+      "eta_factor": 1.0
+    },
+    "selection_guardrails_passed": true
+  }
+]

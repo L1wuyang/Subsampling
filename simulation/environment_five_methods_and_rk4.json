@@ -1,0 +1,32 @@
+{
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "numpy": "1.26.4",
+  "torch": "2.2.2+cu121",
+  "driver_cuda": "12.1",
+  "cpu_affinity": [
+    12
+  ],
+  "threadpools": [
+    {
+      "prefix": "libopenblas",
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "version": "0.3.27",
+      "num_threads": 1,
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "prefix": "libgomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    }
+  ],
+  "data_seed_tag": "amax-budget-18000x1800-paired-20261202-v1",
+  "formal_seed_tag": "formal-V8-20261202-simulation-main-v1",
+  "accuracy_draws": 20,
+  "timing_reps": 5
+}

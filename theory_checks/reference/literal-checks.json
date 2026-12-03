@@ -1,0 +1,522 @@
+[
+  {
+    "cell": 15,
+    "method": "SOAR",
+    "error": 2.42861286636753e-17
+  },
+  {
+    "cell": 16,
+    "method": "SOAR",
+    "error": 1.734723475976807e-18
+  },
+  {
+    "cell": 17,
+    "method": "SOAR",
+    "error": 2.42861286636753e-16
+  },
+  {
+    "cell": 18,
+    "method": "LS",
+    "error": 3.4750056056699705e-18
+  },
+  {
+    "cell": 34,
+    "method": "SOAR",
+    "error": 5.984795992119984e-17
+  },
+  {
+    "cell": 35,
+    "method": "SOAR",
+    "error": 1.457167719820518e-16
+  },
+  {
+    "cell": 36,
+    "method": "SOAR",
+    "error": 2.949029909160572e-17
+  },
+  {
+    "cell": 37,
+    "method": "LS",
+    "error": 1.9812673652722734e-20
+  },
+  {
+    "cell": 53,
+    "method": "SOAR",
+    "error": 1.734723475976807e-18
+  },
+  {
+    "cell": 54,
+    "method": "SOAR",
+    "error": 4.163336342344337e-17
+  },
+  {
+    "cell": 55,
+    "method": "SOAR",
+    "error": 2.47198095326695e-17
+  },
+  {
+    "cell": 56,
+    "method": "LS",
+    "error": 3.9170316820068627e-26
+  },
+  {
+    "cell": 72,
+    "method": "SOAR",
+    "error": 1.734723475976807e-18
+  },
+  {
+    "cell": 73,
+    "method": "SOAR",
+    "error": 3.9898639947466563e-17
+  },
+  {
+    "cell": 74,
+    "method": "SOAR",
+    "error": 5.4643789493269423e-17
+  },
+  {
+    "cell": 75,
+    "method": "LS",
+    "error": 1.2978684112326797e-30
+  },
+  {
+    "cell": 91,
+    "method": "SOAR",
+    "error": 4.7704895589362195e-17
+  },
+  {
+    "cell": 92,
+    "method": "SOAR",
+    "error": 1.0408340855860843e-17
+  },
+  {
+    "cell": 93,
+    "method": "SOAR",
+    "error": 1.0755285551056204e-16
+  },
+  {
+    "cell": 94,
+    "method": "LS",
+    "error": 2.138394232347585e-19
+  },
+  {
+    "cell": 110,
+    "method": "SOAR",
+    "error": 3.426078865054194e-17
+  },
+  {
+    "cell": 111,
+    "method": "SOAR",
+    "error": 9.627715291671279e-17
+  },
+  {
+    "cell": 112,
+    "method": "SOAR",
+    "error": 2.0816681711721685e-17
+  },
+  {
+    "cell": 113,
+    "method": "LS",
+    "error": 8.03711006657962e-23
+  },
+  {
+    "cell": 129,
+    "method": "SOAR",
+    "error": 1.3444106938820255e-17
+  },
+  {
+    "cell": 130,
+    "method": "SOAR",
+    "error": 5.637851296924623e-18
+  },
+  {
+    "cell": 131,
+    "method": "SOAR",
+    "error": 1.6479873021779667e-17
+  },
+  {
+    "cell": 132,
+    "method": "LS",
+    "error": 9.39360614289995e-28
+  },
+  {
+    "cell": 148,
+    "method": "SOAR",
+    "error": 1.0842021724855044e-18
+  },
+  {
+    "cell": 149,
+    "method": "SOAR",
+    "error": 1.5178830414797062e-18
+  },
+  {
+    "cell": 150,
+    "method": "SOAR",
+    "error": 5.637851296924623e-17
+  },
+  {
+    "cell": 151,
+    "method": "LS",
+    "error": 8.938951699182282e-30
+  },
+  {
+    "cell": 167,
+    "method": "SOAR",
+    "error": 2.168404344971009e-18
+  },
+  {
+    "cell": 168,
+    "method": "SOAR",
+    "error": 1.491862189340054e-16
+  },
+  {
+    "cell": 169,
+    "method": "SOAR",
+    "error": 2.2551405187698492e-17
+  },
+  {
+    "cell": 170,
+    "method": "LS",
+    "error": 3.1537088034196733e-20
+  },
+  {
+    "cell": 186,
+    "method": "SOAR",
+    "error": 5.377642775528102e-17
+  },
+  {
+    "cell": 187,
+    "method": "SOAR",
+    "error": 1.6479873021779667e-17
+  },
+  {
+    "cell": 188,
+    "method": "SOAR",
+    "error": 8.153200337090993e-17
+  },
+  {
+    "cell": 189,
+    "method": "LS",
+    "error": 1.7435294331908771e-22
+  },
+  {
+    "cell": 205,
+    "method": "SOAR",
+    "error": 6.808789643208968e-17
+  },
+  {
+    "cell": 206,
+    "method": "SOAR",
+    "error": 4.336808689942018e-18
+  },
+  {
+    "cell": 207,
+    "method": "SOAR",
+    "error": 1.474514954580286e-17
+  },
+  {
+    "cell": 208,
+    "method": "LS",
+    "error": 5.179920798430594e-25
+  },
+  {
+    "cell": 224,
+    "method": "SOAR",
+    "error": 8.239936510889834e-17
+  },
+  {
+    "cell": 225,
+    "method": "SOAR",
+    "error": 1.485356976305141e-17
+  },
+  {
+    "cell": 226,
+    "method": "SOAR",
+    "error": 7.068998164605489e-17
+  },
+  {
+    "cell": 227,
+    "method": "LS",
+    "error": 6.650704316214345e-30
+  },
+  {
+    "cell": 243,
+    "method": "SOAR",
+    "error": 1.734723475976807e-18
+  },
+  {
+    "cell": 244,
+    "method": "SOAR",
+    "error": 5.724587470723463e-17
+  },
+  {
+    "cell": 245,
+    "method": "SOAR",
+    "error": 6.938893903907228e-17
+  },
+  {
+    "cell": 246,
+    "method": "LS",
+    "error": 1.2498033433777084e-20
+  },
+  {
+    "cell": 262,
+    "method": "SOAR",
+    "error": 2.211772431870429e-17
+  },
+  {
+    "cell": 263,
+    "method": "SOAR",
+    "error": 2.5587171270657905e-17
+  },
+  {
+    "cell": 264,
+    "method": "SOAR",
+    "error": 1.0061396160665481e-16
+  },
+  {
+    "cell": 265,
+    "method": "LS",
+    "error": 2.7219361944085966e-22
+  },
+  {
+    "cell": 281,
+    "method": "SOAR",
+    "error": 7.806255641895632e-18
+  },
+  {
+    "cell": 282,
+    "method": "SOAR",
+    "error": 7.914675859144182e-18
+  },
+  {
+    "cell": 283,
+    "method": "SOAR",
+    "error": 3.3176586478056436e-17
+  },
+  {
+    "cell": 284,
+    "method": "LS",
+    "error": 5.2101897728857564e-24
+  },
+  {
+    "cell": 300,
+    "method": "SOAR",
+    "error": 4.466912950640278e-17
+  },
+  {
+    "cell": 301,
+    "method": "SOAR",
+    "error": 9.172350379227368e-17
+  },
+  {
+    "cell": 302,
+    "method": "SOAR",
+    "error": 1.6263032587282567e-17
+  },
+  {
+    "cell": 303,
+    "method": "LS",
+    "error": 1.6612251171886154e-29
+  },
+  {
+    "cell": 319,
+    "method": "SOAR",
+    "error": 4.2500725161431774e-17
+  },
+  {
+    "cell": 320,
+    "method": "SOAR",
+    "error": 6.765421556309548e-17
+  },
+  {
+    "cell": 321,
+    "method": "SOAR",
+    "error": 3.469446951953614e-17
+  },
+  {
+    "cell": 322,
+    "method": "LS",
+    "error": 3.442441159314983e-18
+  },
+  {
+    "cell": 338,
+    "method": "SOAR",
+    "error": 3.903127820947816e-17
+  },
+  {
+    "cell": 339,
+    "method": "SOAR",
+    "error": 8.283304597789254e-17
+  },
+  {
+    "cell": 340,
+    "method": "SOAR",
+    "error": 2.8297676701871666e-17
+  },
+  {
+    "cell": 341,
+    "method": "LS",
+    "error": 2.3032384234854094e-22
+  },
+  {
+    "cell": 357,
+    "method": "SOAR",
+    "error": 2.6020852139652106e-17
+  },
+  {
+    "cell": 358,
+    "method": "SOAR",
+    "error": 1.214306433183765e-17
+  },
+  {
+    "cell": 359,
+    "method": "SOAR",
+    "error": 3.642919299551295e-17
+  },
+  {
+    "cell": 360,
+    "method": "LS",
+    "error": 8.083474374502792e-27
+  },
+  {
+    "cell": 376,
+    "method": "SOAR",
+    "error": 1.3931997916438732e-17
+  },
+  {
+    "cell": 377,
+    "method": "SOAR",
+    "error": 1.3227266504323154e-17
+  },
+  {
+    "cell": 378,
+    "method": "SOAR",
+    "error": 2.3201926491189795e-17
+  },
+  {
+    "cell": 379,
+    "method": "LS",
+    "error": 1.4941902788451004e-29
+  },
+  {
+    "cell": 395,
+    "method": "SOAR",
+    "error": 6.505213034913027e-17
+  },
+  {
+    "cell": 396,
+    "method": "SOAR",
+    "error": 4.423544863740858e-17
+  },
+  {
+    "cell": 397,
+    "method": "SOAR",
+    "error": 3.0878077872387166e-16
+  },
+  {
+    "cell": 398,
+    "method": "LS",
+    "error": 4.3632122950947104e-20
+  },
+  {
+    "cell": 414,
+    "method": "SOAR",
+    "error": 2.862293735361732e-17
+  },
+  {
+    "cell": 415,
+    "method": "SOAR",
+    "error": 1.8648277366750676e-17
+  },
+  {
+    "cell": 416,
+    "method": "SOAR",
+    "error": 5.594483210025203e-17
+  },
+  {
+    "cell": 417,
+    "method": "LS",
+    "error": 1.2891981431679732e-23
+  },
+  {
+    "cell": 433,
+    "method": "SOAR",
+    "error": 3.426078865054194e-17
+  },
+  {
+    "cell": 434,
+    "method": "SOAR",
+    "error": 3.924811864397526e-17
+  },
+  {
+    "cell": 435,
+    "method": "SOAR",
+    "error": 1.1763593571467723e-17
+  },
+  {
+    "cell": 436,
+    "method": "LS",
+    "error": 7.756751175171121e-26
+  },
+  {
+    "cell": 452,
+    "method": "SOAR",
+    "error": 6.613633252161577e-18
+  },
+  {
+    "cell": 453,
+    "method": "SOAR",
+    "error": 1.0408340855860843e-17
+  },
+  {
+    "cell": 454,
+    "method": "SOAR",
+    "error": 4.336808689942018e-19
+  },
+  {
+    "cell": 455,
+    "method": "LS",
+    "error": 1.7005729276030127e-29
+  },
+  {
+    "cell": 461,
+    "method": "SOAR",
+    "error": 1.3877787807814457e-17
+  },
+  {
+    "cell": 462,
+    "method": "LS",
+    "error": 1.15709746396674e-19
+  },
+  {
+    "cell": 468,
+    "method": "SOAR",
+    "error": 2.5153490401663703e-17
+  },
+  {
+    "cell": 469,
+    "method": "LS",
+    "error": 5.0141470117139464e-29
+  },
+  {
+    "cell": 475,
+    "method": "SOAR",
+    "error": 5.204170427930421e-18
+  },
+  {
+    "cell": 476,
+    "method": "LS",
+    "error": 2.5797612635936295e-19
+  },
+  {
+    "cell": 482,
+    "method": "SOAR",
+    "error": 1.8431436932253575e-18
+  },
+  {
+    "cell": 483,
+    "method": "LS",
+    "error": 5.502345826360868e-29
+  }
+]
