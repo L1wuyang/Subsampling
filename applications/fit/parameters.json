@@ -1,0 +1,150 @@
+{
+ "LUCAS": {
+  "task": "LUCAS",
+  "s": 1.0,
+  "spec": {
+   "method": "SOAR",
+   "alpha": 8e-06,
+   "step": 0.3333333333333333,
+   "steps": 3000,
+   "eta": 0.0
+  },
+  "budgets": [
+   256,
+   512,
+   1024
+  ],
+  "inputs": {
+   "X.npy": "37a78e348cd997470528c958f8cfdf17ebcf77e644080d06e762bd97a9544cd2",
+   "y.npy": "bf7f203123717e44e1a6b9eb249558349e75c67e8809810b0c12832ab794bf43",
+   "frozen_soar.json": "654412aa91959678f08e379fb6a3782ac791993b24604632538553137a6b2b5c"
+  },
+  "shape": [
+   13114,
+   1051
+  ],
+  "T": 1000.0,
+  "historical_spec": {
+   "method": "SOAR",
+   "alpha": 8e-06,
+   "step": 0.07070749541022522,
+   "steps": 12248,
+   "eta": 0.0
+  },
+  "rounded_inputs": {
+   "X.npy": "e8d395e47ae5fecb711c029d6b6b5073f3cec2eb37d0ec8177213c4f668183f8",
+   "y.npy": "9d6b1d9c5f6d2da18d1b81d00b9a9a2f0eea85b6f33aa20a5819969b1f49ae0e"
+  }
+ },
+ "CD19": {
+  "task": "CD19",
+  "s": 0.5,
+  "spec": {
+   "method": "SOAR",
+   "alpha": 0.001665040650406504,
+   "step": 0.15471466424209523,
+   "steps": 388,
+   "eta": 0.0
+  },
+  "budgets": [
+   984,
+   1968,
+   2952
+  ],
+  "inputs": {
+   "X.npy": "3587ee756d9f013072268a88be44b1fe4fe2ab6f38a398a571cfbdfb50bc1d10",
+   "y.npy": "007c25384d8a73013a370a6960f4968208b6b8c3d4bb7a447e39c46cdd21da80",
+   "frozen_soar.json": "013eb1ca47e6872d78f7844bcb0d00332924104f6dafe156fd882ef9d083c7c0"
+  },
+  "shape": [
+   19690,
+   4096
+  ],
+  "T": 60.02928972593295,
+  "historical_spec": {
+   "method": "SOAR",
+   "alpha": 0.001665040650406504,
+   "step": 0.15471466424209523,
+   "steps": 388,
+   "eta": 0.0
+  },
+  "rounded_inputs": {
+   "X.npy": "9afeeb5c934d3ce10a8fad09c597ef422272e8303cc27ce176b40586de34abf8",
+   "y.npy": "0edd2bbcb1a7fe005a1cd3a975da4589af1867cead83d29faf6d2ef1413568fc"
+  }
+ },
+ "CD14": {
+  "task": "CD14",
+  "s": 0.5,
+  "spec": {
+   "method": "SOAR",
+   "alpha": 0.001665040650406504,
+   "step": 0.15471466424209523,
+   "steps": 388,
+   "eta": 0.0
+  },
+  "budgets": [
+   984,
+   1968,
+   2952
+  ],
+  "inputs": {
+   "X.npy": "3587ee756d9f013072268a88be44b1fe4fe2ab6f38a398a571cfbdfb50bc1d10",
+   "y.npy": "9a2d9e18d101e080da6a04aaa59dd1bde96288d7988ff2c429f2521da8c89c0f",
+   "frozen_soar.json": "013eb1ca47e6872d78f7844bcb0d00332924104f6dafe156fd882ef9d083c7c0"
+  },
+  "shape": [
+   19690,
+   4096
+  ],
+  "T": 60.02928972593295,
+  "historical_spec": {
+   "method": "SOAR",
+   "alpha": 0.001665040650406504,
+   "step": 0.15471466424209523,
+   "steps": 388,
+   "eta": 0.0
+  },
+  "rounded_inputs": {
+   "X.npy": "9afeeb5c934d3ce10a8fad09c597ef422272e8303cc27ce176b40586de34abf8",
+   "y.npy": "85b24d74383ac9beb0de1af915cd9ce916be6ac97566e9991dfde4ffdd94caa5"
+  }
+ },
+ "MRI": {
+  "task": "MRI",
+  "s": 0.5,
+  "spec": {
+   "method": "SOAR",
+   "alpha": 0.0006002604166666667,
+   "step": 0.2576760455484825,
+   "steps": 388,
+   "eta": 0
+  },
+  "budgets": [
+   1024,
+   2048,
+   3072
+  ],
+  "inputs": {
+   "X.npy": "5bd6ed1b9f28a6ee649d8dae1a642930f26d5b63797c73621898fbe96fdaaf5c",
+   "y.npy": "66160fc9e4be8c546cd39ee88c974b82c67b45dab6efa7c4bbce15f30f24a959",
+   "frozen_soar.json": "0ac33a481f3ff99c2ca24420faa0665a85a80d8eaa313619b1d3cfce7dfa6c73"
+  },
+  "shape": [
+   43008,
+   3227
+  ],
+  "T": 99.97830567281122,
+  "historical_spec": {
+   "method": "SOAR",
+   "alpha": 0.0006002604166666667,
+   "step": 0.2576760455484825,
+   "steps": 388,
+   "eta": 0
+  },
+  "rounded_inputs": {
+   "X.npy": "d64d02603e7cd3d442cb6a492b184f1d80a8270593fdf3fecffcedf748ca643a",
+   "y.npy": "6075de87683036eceec7fe6dadc8b9bee576b8d23d76c2b8db02b1019d2c17d9"
+  }
+ }
+}

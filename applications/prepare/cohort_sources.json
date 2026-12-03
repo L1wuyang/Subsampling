@@ -1,0 +1,23 @@
+[
+  {
+    "cohort": "PBMC",
+    "filename": "pbmc_10k_protein_v3_filtered_feature_bc_matrix.h5",
+    "url": "https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_10k_protein_v3/pbmc_10k_protein_v3_filtered_feature_bc_matrix.h5",
+    "bytes": 21788278,
+    "sha256": "6d69deb9c1868e6441996e1593fce74e5a3222bdee834bc90e1b77581991eb1e"
+  },
+  {
+    "cohort": "LUCAS",
+    "filename": "ossl_soillab_v1.3.parquet",
+    "url": "https://storage.googleapis.com/soilspec4gg-public/datasets/LUCAS/ossl_soillab_v1.3.parquet",
+    "bytes": 1087292,
+    "sha256": "4baf1ff208fd7c94d2b57f76ba8a2faedd024ba2bfcbdcc8a737be6223e96ebc"
+  },
+  {
+    "cohort": "LUCAS",
+    "filename": "ossl_visnir_v1.3.parquet",
+    "url": "https://storage.googleapis.com/soilspec4gg-public/datasets/LUCAS/ossl_visnir_v1.3.parquet",
+    "bytes": 343893327,
+    "sha256": "4720d52e383d2cd28bf23cae5be10c22db55afcaf4e97dc5bab7ef37effc39b9"
+  }
+]
